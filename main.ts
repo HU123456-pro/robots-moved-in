@@ -1,8 +1,9 @@
 // The Robots Moved In: One-Line Joke Contest — make.fun entry.
 // Writes this entry's text to /output/entry.txt.
-// Craft note:
+// Craft note (revision):
 // Three escalating domestic details (named vacuum, judging kettle, human doing
-// chores) land the takeover without a single laser or uprising.
+// chores) land the takeover without a single laser or uprising. Ending on
+// "by hand" instead of naming the irony lets the reversal speak for itself.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
